@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation one page</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <button class="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="menu">
+      <span class="pill"></span>
+      <ul>
+        <li><a href="#section1" class="active">Section 1</a></li>
+        <li><a href="#section2">Section 2</a></li>
+        <li><a href="#section3">Section 3</a></li>
+        <li><a href="#section4">Section 4</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="section1">
+    <h1>Section 1</h1>
+  </section>
+
+  <section id="section2">
+    <h1>Section 2</h1>
+  </section>
+
+  <section id="section3">
+    <h1>Section 3</h1>
+  </section>
+
+  <section id="section4">
+    <h1>Section 4</h1>
+  </section>
+
+  <div class="indicators">
+    <div class="active" data-target="section1"></div>
+    <div data-target="section2"></div>
+    <div data-target="section3"></div>
+    <div data-target="section4"></div>
+  </div>
+
+  <script src="js/actions.js"></script>
+</body>
+</html>
